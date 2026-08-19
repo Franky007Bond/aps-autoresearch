@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Downloaded UCI data and generated experiment output.
+artifacts/data/
+artifacts/last_result.json
+artifacts/final_result.json
+artifacts/codex_stdout.jsonl
+artifacts/codex_stderr.log
+artifacts/iter_*_summary.txt
+
+# Local secrets and editor/OS state.
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
