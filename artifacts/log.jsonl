@@ -1,1 +1,2 @@
 
+{"duration_seconds":22.828,"fn":5,"fp":361,"hypothesis":"Initial median-imputed balanced random-forest baseline","kept":true,"notes":"Median imputation with missing indicators, balanced random forest, and exact cost threshold sweep.","status":"ok","threshold":0.1270350353997247,"timestamp":"2026-08-25T20:08:54.973979+00:00","total_cost":6110}
